@@ -1,0 +1,1 @@
+powershell -ExecutionPolicy Bypass -File .\run_replace_pdf.ps1
